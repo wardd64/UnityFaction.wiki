@@ -4,10 +4,11 @@
 * Reading and unpacking VPP files
 * Reading RFL files
 * Building static geometry
-
+* Building movers and moving geometry
 
 ## In progress
-* Building movers and moving geometry
+* Building triggers & events
+* Including basic clutter (switches)
 * Handling rooms and lighting
 * Building skyboxes
 * Providing entity functionalty
