@@ -1,5 +1,7 @@
 # Unity Faction
 
+_Special thanks to Rafalh, for help with reverse engineering Redfaction files, such as RFL, VPP, V3D and VBM. See his original work on [OpenFaction](https://github.com/rafalh/openfaction)._
+
 ## Currently finished
 * Reading and unpacking VPP files
 * Reading RFL files (Redfaction levels)
